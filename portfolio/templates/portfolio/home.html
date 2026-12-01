@@ -1,0 +1,310 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="tet">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio | Lucio Malik</title>
+
+    <link rel="stylesheet" href="{% static 'portfolio/style.css' %}">
+    <link rel="stylesheet"
+href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+   
+<header class="navbar">
+    <div class="logo">
+        <span>&lt;/&gt;</span> PORTFÓLIU
+    </div>
+
+    <nav class="nav-menu">
+        <a href="#about">👤 Kona ba Ha'u</a>
+        <a href="#education">🎓 Edukasaun</a>
+        <a href="#skills">⚙ Kapasidade</a>
+        <a href="#project">💻 Projetu</a>
+        <a href="#experience">💼 Esperiénsia</a>
+        <a href="#contact">✉ Kontaktu</a>
+    </nav>
+</header>
+
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <div class="hero-content">
+            <h2>Olá, Ha'u mak</h2>
+
+            <h1>Lucio Malik Amral de Araujo</h1>
+
+            <h3>
+                Desenvolvedor Web & <span>Django</span>
+            </h3>
+
+            <p>
+                Bem-vindu mai ha'u-nia website portfólio pessoal.
+                Ha'u iha kapasidade nebe mak naton hodi dezenvove aplikasaun web no
+                troka ideia ba realidade.
+            </p>
+
+            <a href="#contact" class="btn">
+                ✈ Kontaktu Ha'u
+            </a>
+        </div>
+
+       
+<div class="hero-image">
+    <img src="{% static 'portfolio/images/profile.png' %}" alt="Profile">
+</div>
+
+
+    </section>
+
+    <!-- CONTENT -->
+    <main class="container">
+
+        <!-- ABOUT -->
+       <section class="card" id="about">
+
+            <h2>👤 Kona-ba Ha'u</h2>
+
+            <p>
+                Ha'u mak Lucio Malik Amral de Araujo,
+                husi estudante engenharia informatika husi hau iha hanoin pozitivu,
+                gosta aprendizajen teknolojia, no hakarak
+                dezenvolve solusaun nebe inovativu liu.
+            </p>
+
+            <ul class="info">
+                <li>📅 Moris: 26 Dec 2008</li>
+                <li>🏠 Ainaro, Timor-Leste</li>
+                <li>✉ 25086LucioMalik@gmail.com</li>
+                <li>☎ +670 7323 3042</li>
+            </ul>
+        </section>
+
+        <!-- EDUCATION -->
+       
+<section class="card" id="education">
+    <h2>🎓 Ha'u-nia Edukasaun</h2>
+
+    <div class="education-item">
+        <h3>Universidade Nasional Timor Lorosa'e</h3>
+        <p>Licensitura iha Siénsia Komputasaun</p>
+        <p>Semestre 4 — Estudu kontinua</p>
+        <span>Estudante Ativu</span>
+    </div>
+
+    <div class="education-item">
+        <h3>Eskola Sekundária Nossa Senhora de Lourdes</h3>
+        <p>Ensinu Sekundária</p>
+        <span>2022 – 2024</span>
+    </div>
+
+</section>
+
+        
+<!-- SKILLS -->
+<section class="card" id="skills">
+    <h2>⚙ Ha'u-nia Kapasidade</h2>
+
+    <div class="skills">
+
+        <span>
+            <i class="devicon-python-plain colored"></i>
+            Python
+        </span>
+
+        <span>
+            <i class="devicon-django-plain"></i>
+            Django
+        </span>
+
+        <span>
+            <i class="devicon-html5-plain colored"></i>
+            HTML
+        </span>
+
+        <span>
+            <i class="devicon-css3-plain colored"></i>
+            CSS
+        </span>
+
+        <span>
+            <i class="devicon-javascript-plain colored"></i>
+            JavaScript
+        </span>
+
+        <span>
+            <i class="devicon-mysql-plain colored"></i>
+            MySQL
+        </span>
+
+        <span>
+            <i class="devicon-php-plain colored"></i>
+            PHP
+        </span>
+
+        <span>
+            <i class="devicon-bootstrap-plain colored"></i>
+            Bootstrap
+        </span>
+
+    </div>
+</section>
+
+
+        <!-- PROJECT -->
+        <section class="card project-section" id="project">
+
+    <h2>
+        💻 Ha'u-nia Projetu
+        <span class="project-label">MEU PROJETU</span>
+    </h2>
+
+    <div class="project">
+        <img
+            src="{% static 'portfolio/images/project.png' %}"
+            alt="Website Portfolio">
+
+        <div>
+            <h3>Website Portfólio</h3>
+
+            <p>
+                Website portfólio ida ne'ebé uza Python
+                Django no MySQL.
+            </p>
+
+            <a href="https://github.com/25086luciomalik/luciomalik"
+               class="project-btn"
+               target="_blank">
+                Haree Projetu →
+            </a>
+        </div>
+    </div>
+
+</section>
+        <!-- EXPERIENCE -->
+        <section class="card" id="experience">
+            <h2>💼 Ha'u-nia Esperiénsia</h2>
+
+            <div class="project">
+                <img 
+                    src="{% static 'portfolio/images/experience.webp' %}"
+                    alt="Esperiénsia UNTL">
+                <div>
+                    <h3>UNTL </h3>
+
+                    <p>2025 - Agora</p>
+
+                    <p>
+                        Aprende sistema no jestaun
+                        komputador iha universidade.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+       <section class="card" id="contact">
+            <h2>✉ Kontaktu Ha'u</h2>
+
+            <form method="POST">
+                {% csrf_token %}
+
+                <div class="form-grid">
+
+                    <input type="text"
+                           name="name"
+                           placeholder="Naran Ha'u"
+                           required>
+
+                    <input type="text"
+                           name="subject"
+                           placeholder="Asuntu"
+                           required>
+
+                    <input type="email"
+                           name="email"
+                           placeholder="E-mail Ha'u"
+                           required>
+
+                    <textarea name="message"
+                              placeholder="Mensajen"
+                              required></textarea>
+
+                </div>
+
+                <button type="submit">
+                    ✈ Haruka Mensajen
+                </button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © 2026 Lucio Malik Amral de Araujo |
+            Dezenvolvidu uza Python Django no MySQL
+        </p>
+
+      
+<div class="social">
+    <a href="https://facebook.com/"
+       target="_blank" rel="noopener noreferrer">Facebook</a>
+
+    <a href="https://github.com/25086luciomalik/luciomalik"
+       target="_blank" rel="noopener noreferrer">GitHub</a>
+
+    <a href="https://luciomalik.blogspot.com/"
+       target="_blank" rel="noopener noreferrer">Blogger</a>
+
+    <a href="https://youtube.com/"
+       target="_blank" rel="noopener noreferrer">YouTube</a>
+</div>
+
+
+    </footer>
+
+</body>
+</html>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const form = document.querySelector(".card form");
+
+    if (!form) return;
+
+    form.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        const name = form.querySelector('[name="name"]').value;
+        const subject = form.querySelector('[name="subject"]').value;
+        const email = form.querySelector('[name="email"]').value;
+        const message = form.querySelector('[name="message"]').value;
+
+        const body =
+            "Naran: " + name + "\n" +
+            "Email: " + email + "\n\n" +
+            "Mensajen:\n" + message;
+
+        const mailto =
+            "mailto:lucio@email.com" +
+            "?subject=" + encodeURIComponent(subject) +
+            "&body=" + encodeURIComponent(body);
+
+        window.location.href = mailto;
+    });
+
+});
+</script>
+

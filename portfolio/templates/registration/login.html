@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="tet">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Login</title>
+
+   
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e40af, #2563eb);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.login-box {
+    background: #ffffff;
+    padding: 40px;
+    width: 350px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    transition: 0.4s ease;
+}
+
+/* Efeitu ba Login Box */
+.login-box:hover {
+    box-shadow: 0 0 25px rgba(96,165,250,0.7),
+                0 15px 45px rgba(0,0,0,0.3);
+    transform: translateY(-4px);
+}
+
+h2 {
+    color: #1e3a8a;
+    font-size: 28px;
+    transition: 0.3s;
+}
+
+h2:hover {
+    color: #2563eb;
+    text-shadow: 0 0 12px rgba(37,99,235,0.4);
+}
+
+.login-box p {
+    color: #64748b;
+}
+
+/* Username no Password */
+input {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border: 2px solid #cbd5e1;
+    border-radius: 9px;
+    background: #eff6ff;
+    color: #1e293b;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+/* Cursor kona input */
+input:hover {
+    border-color: #3b82f6;
+    background: #dbeafe;
+    box-shadow: 0 0 12px rgba(59,130,246,0.3);
+}
+
+/* Bainhira hili input */
+input:focus {
+    outline: none;
+    border-color: #2563eb;
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(37,99,235,0.18),
+                0 0 18px rgba(37,99,235,0.35);
+}
+
+/* Botão Login */
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 10px;
+    background: linear-gradient(135deg, #1e40af, #2563eb);
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Cursor kona botão */
+button:hover {
+    background: linear-gradient(135deg, #3b82f6, #06b6d4);
+    box-shadow: 0 0 12px #60a5fa,
+                0 0 25px rgba(6,182,212,0.6);
+    transform: translateY(-3px);
+}
+
+/* Bainhira klik */
+button:active {
+    transform: scale(0.96);
+    box-shadow: 0 0 20px #2563eb;
+}
+
+.error {
+    color: #dc2626;
+}
+</style>
+
+
+</head>
+
+<body>
+
+<div class="login-box">
+
+    <h2>Admin Login</h2>
+
+    <p>Bemvindu ba sistema administrasaun</p>
+
+    {% if form.errors %}
+        <p class="error">
+            Username ka password sala!
+        </p>
+    {% endif %}
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <input
+            type="text"
+            name="username"
+            placeholder="Username"
+            required
+        >
+
+        <input
+            type="password"
+            name="password"
+            placeholder="Password"
+            required
+        >
+
+        <button type="submit">Login</button>
+    </form>
+
+</div>
+
+</body>
+</html>
